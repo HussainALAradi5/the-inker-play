@@ -1,4 +1,4 @@
-# The Inker (demo)
+# Six Pages to Live (demo)
 
 Play in the browser: https://hussainalaradi5.github.io/the-inker-play/
 
